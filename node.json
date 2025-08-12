@@ -1,0 +1,3457 @@
+{
+  "id": "211:6900",
+  "name": "Add Employee",
+  "type": "FRAME",
+  "scrollBehavior": "SCROLLS",
+  "children": [
+    {
+      "id": "211:6901",
+      "name": "Rectangle 24",
+      "type": "RECTANGLE",
+      "scrollBehavior": "SCROLLS",
+      "blendMode": "PASS_THROUGH",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.364705890417099,
+            "g": 0.43529412150382996,
+            "b": 0.5058823823928833,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "absoluteBoundingBox": {
+        "x": -6267,
+        "y": 7450,
+        "width": 993,
+        "height": 58
+      },
+      "absoluteRenderBounds": {
+        "x": -6267,
+        "y": 7450,
+        "width": 993,
+        "height": 58
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "effects": [],
+      "interactions": []
+    },
+    {
+      "id": "211:6902",
+      "name": "<Typography>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:1772",
+      "componentProperties": {
+        "Content#61:0": {
+          "value": "New Employee monthly salary data",
+          "type": "TEXT"
+        },
+        "Variant": {
+          "value": "h6",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Gutter Bottom": {
+          "value": "False",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6902",
+          "overriddenFields": [
+            "counterAxisSizingMode"
+          ]
+        },
+        {
+          "id": "I211:6902;6605:52887",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [],
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -6239,
+        "y": 7461,
+        "width": 318,
+        "height": 32
+      },
+      "absoluteRenderBounds": {
+        "x": -6239,
+        "y": 7461,
+        "width": 318,
+        "height": 32
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "interactions": []
+    },
+    {
+      "id": "211:6903",
+      "name": "Extended FAB",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:105",
+      "componentProperties": {
+        "Icon#52946:102": {
+          "value": "1:4388",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": []
+        },
+        "Label text#53923:602": {
+          "value": "Add",
+          "type": "TEXT"
+        },
+        "Style": {
+          "value": "Secondary",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6903",
+          "overriddenFields": [
+            "bottomLeftRadius",
+            "bottomRightRadius",
+            "cornerRadius",
+            "counterAxisSizingMode",
+            "effects",
+            "fills",
+            "height",
+            "inheritFillStyleId",
+            "pluginData",
+            "sharedPluginData",
+            "topLeftRadius",
+            "topRightRadius",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6903;53939:32918",
+          "overriddenFields": [
+            "pluginData",
+            "sharedPluginData"
+          ]
+        },
+        {
+          "id": "I211:6903;53939:32919",
+          "overriddenFields": [
+            "fills",
+            "name"
+          ]
+        },
+        {
+          "id": "I211:6903;53939:32919;7475:54225",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6903;53939:32920",
+          "overriddenFields": [
+            "fills",
+            "inheritFillStyleId",
+            "pluginData",
+            "sharedPluginData"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": true,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.8627451062202454,
+            "g": 0.3529411852359772,
+            "b": 0.2862745225429535,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": {
+            "r": 0.8627451062202454,
+            "g": 0.3529411852359772,
+            "b": 0.2862745225429535,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "cornerRadius": 5,
+      "cornerSmoothing": 0.49000000953674316,
+      "strokeWeight": 0,
+      "strokeAlign": "CENTER",
+      "backgroundColor": {
+        "r": 0.8627451062202454,
+        "g": 0.3529411852359772,
+        "b": 0.2862745225429535,
+        "a": 1
+      },
+      "layoutMode": "VERTICAL",
+      "primaryAxisSizingMode": "FIXED",
+      "counterAxisAlignItems": "CENTER",
+      "primaryAxisAlignItems": "CENTER",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5403,
+        "y": 7732,
+        "width": 98,
+        "height": 40
+      },
+      "absoluteRenderBounds": {
+        "x": -5403,
+        "y": 7732,
+        "width": 98,
+        "height": 40
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "minWidth": 80,
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "FIXED",
+      "effects": [],
+      "transitionNodeID": "1:101",
+      "transitionDuration": 200,
+      "transitionEasing": "CUSTOM_BEZIER",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:101",
+              "navigation": "CHANGE_TO",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "CUSTOM_CUBIC_BEZIER",
+                  "easingFunctionCubicBezier": {
+                    "x1": 0.20000000298023224,
+                    "y1": 0,
+                    "x2": 0,
+                    "y2": 1
+                  }
+                },
+                "duration": 0.20000000298023224
+              },
+              "resetVideoPosition": false,
+              "resetScrollPosition": false,
+              "preserveScrollPosition": false
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "ON_PRESS"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:92",
+              "navigation": "CHANGE_TO",
+              "transition": {
+                "type": "SMART_ANIMATE",
+                "easing": {
+                  "type": "CUSTOM_CUBIC_BEZIER",
+                  "easingFunctionCubicBezier": {
+                    "x1": 0.20000000298023224,
+                    "y1": 0,
+                    "x2": 0,
+                    "y2": 1
+                  }
+                },
+                "duration": 0.20000000298023224
+              },
+              "resetVideoPosition": false,
+              "resetScrollPosition": false,
+              "preserveScrollPosition": false
+            }
+          ]
+        },
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": null,
+              "navigation": "NAVIGATE",
+              "transition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6905",
+      "name": "CloseFilled",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:4382",
+      "overrides": [
+        {
+          "id": "211:6905",
+          "overriddenFields": [
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID"
+          ]
+        },
+        {
+          "id": "I211:6905;7475:54258",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": true,
+      "background": [],
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "absoluteBoundingBox": {
+        "x": -5317,
+        "y": 7465,
+        "width": 24,
+        "height": 24
+      },
+      "absoluteRenderBounds": {
+        "x": -5317,
+        "y": 7465,
+        "width": 24,
+        "height": 24
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "effects": [],
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "CLOSE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6906",
+      "name": "Input",
+      "type": "FRAME",
+      "scrollBehavior": "SCROLLS",
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [],
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "itemSpacing": 4.5,
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5448,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5448,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "interactions": []
+    },
+    {
+      "id": "211:6915",
+      "name": "Input",
+      "type": "FRAME",
+      "scrollBehavior": "SCROLLS",
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [],
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "itemSpacing": 4.5,
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5768,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5768,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "interactions": []
+    },
+    {
+      "id": "211:6924",
+      "name": "Input",
+      "type": "FRAME",
+      "scrollBehavior": "SCROLLS",
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [],
+      "fills": [],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "itemSpacing": 4.5,
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5609,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5609,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "interactions": []
+    },
+    {
+      "id": "211:6933",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6933;6570:48913",
+        "I211:6933;6570:48913;6594:47652",
+        "I211:6933;10045:127798",
+        "I211:6933;10045:127798;6594:47652",
+        "I211:6933;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Employment %",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "100 %",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6933",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6933;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6933;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6933;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5768,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5768,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6934",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6934;6570:48913",
+        "I211:6934;6570:48913;6594:47652",
+        "I211:6934;10045:127798",
+        "I211:6934;10045:127798;6594:47652",
+        "I211:6934;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Birth number",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "12345678910",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6934",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6934;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6934;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6934;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -6239,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -6239,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6935",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6935;6570:48913",
+        "I211:6935;6570:48913;6594:47652",
+        "I211:6935;10045:127798",
+        "I211:6935;10045:127798;6594:47652",
+        "I211:6935;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Additional salary",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "---",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6935",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6935;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6935;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6935;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5768,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5768,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6936",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6936;6570:48913",
+        "I211:6936;6570:48913;6594:47652",
+        "I211:6936;10045:127798",
+        "I211:6936;10045:127798;6594:47652",
+        "I211:6936;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Period salary",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "0",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6936",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6936;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6936;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6936;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5607,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5607,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6937",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6937;6570:48913",
+        "I211:6937;6570:48913;6594:47652",
+        "I211:6937;10045:127798",
+        "I211:6937;10045:127798;6594:47652",
+        "I211:6937;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Number of hours per year",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "1732",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6937",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6937;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6937;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6937;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5448,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5448,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6938",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6938;6570:48913",
+        "I211:6938;6570:48913;6594:47652",
+        "I211:6938;10045:127798",
+        "I211:6938;10045:127798;6594:47652",
+        "I211:6938;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Name",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "Jorgen",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6938",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6938;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6938;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6938;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -6239,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -6239,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6939",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6939;6570:48913",
+        "I211:6939;6570:48913;6594:47652",
+        "I211:6939;10045:127798",
+        "I211:6939;10045:127798;6594:47652",
+        "I211:6939;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Last Name",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "Steiune",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6939",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6939;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6939;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6939;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -6086,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -6086,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6940",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6940;6570:48913",
+        "I211:6940;6570:48913;6594:47652",
+        "I211:6940;10045:127798",
+        "I211:6940;10045:127798;6594:47652",
+        "I211:6940;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Status",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "Sick",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6940",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6940;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6940;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6940;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5927,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5927,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6941",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6941;6570:48913",
+        "I211:6941;6570:48913;6594:47652",
+        "I211:6941;10045:127798",
+        "I211:6941;10045:127798;6594:47652",
+        "I211:6941;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "e-mail",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "Jorgen-a-mail.com",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6941",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6941;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6941;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6941;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -6239,
+        "y": 7593,
+        "width": 293,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -6239,
+        "y": 7593,
+        "width": 293,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6942",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6942;6570:48913",
+        "I211:6942;6570:48913;6594:47652",
+        "I211:6942;10045:127798",
+        "I211:6942;10045:127798;6594:47652",
+        "I211:6942;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Annual salary",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "650000",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6942",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6942;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6942;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6942;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5927,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5927,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6943",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6943;6570:48913",
+        "I211:6943;6570:48913;6594:47652",
+        "I211:6943;10045:127798",
+        "I211:6943;10045:127798;6594:47652",
+        "I211:6943;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Enployments started",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "---",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6943",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6943;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6943;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6943;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -6086,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -6086,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6944",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6944;6570:48913",
+        "I211:6944;6570:48913;6594:47652",
+        "I211:6944;10045:127798",
+        "I211:6944;10045:127798;6594:47652",
+        "I211:6944;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Salary type",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "---",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6944",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6944;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6944;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6944;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5448,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5448,
+        "y": 7593,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:6945",
+      "name": "<TextField>",
+      "type": "INSTANCE",
+      "scrollBehavior": "SCROLLS",
+      "componentId": "1:2030",
+      "exposedInstances": [
+        "I211:6945;6570:48913",
+        "I211:6945;6570:48913;6594:47652",
+        "I211:6945;10045:127798",
+        "I211:6945;10045:127798;6594:47652",
+        "I211:6945;6570:48916"
+      ],
+      "componentProperties": {
+        "Type: number?#1501:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Label#11073:2074": {
+          "value": "Emnployments end date",
+          "type": "TEXT"
+        },
+        "Adorn. End?#10045:202": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Value?#10060:82": {
+          "value": true,
+          "type": "BOOLEAN"
+        },
+        "↳ Start Instance#10244:82": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT",
+              "key": "f4177b5aa47e1d9f94c0f4dd6892e0e51ca79f94"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69cc5a63fe7180226b09e0bc53c1388548856226"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "↳ Placeholder#11446:0": {
+          "value": "Placeholder",
+          "type": "TEXT"
+        },
+        "Helper?#10045:0": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "Placeholder?#10060:123": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ Value#11069:1345": {
+          "value": "---",
+          "type": "TEXT"
+        },
+        "Adorn. Start?#10045:161": {
+          "value": false,
+          "type": "BOOLEAN"
+        },
+        "↳ End Instance#10244:123": {
+          "value": "1:1790",
+          "type": "INSTANCE_SWAP",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "038d03a79f15855ef4ebfb501089184ffbd77e12"
+            },
+            {
+              "type": "COMPONENT_SET",
+              "key": "69ea88137c32ac85a6b0a9a3621411ac1eaa47a0"
+            }
+          ]
+        },
+        "Variant": {
+          "value": "Standard",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Size": {
+          "value": "Small",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "State": {
+          "value": "Enabled",
+          "type": "VARIANT",
+          "boundVariables": {}
+        },
+        "Has Value": {
+          "value": "True",
+          "type": "VARIANT",
+          "boundVariables": {}
+        }
+      },
+      "overrides": [
+        {
+          "id": "211:6945",
+          "overriddenFields": [
+            "height",
+            "transitionDuration",
+            "transitionEasing",
+            "transitionNodeID",
+            "width"
+          ]
+        },
+        {
+          "id": "I211:6945;11153:211510",
+          "overriddenFields": [
+            "strokes"
+          ]
+        },
+        {
+          "id": "I211:6945;6570:48911",
+          "overriddenFields": [
+            "fills"
+          ]
+        },
+        {
+          "id": "I211:6945;6570:48914",
+          "overriddenFields": [
+            "fills"
+          ]
+        }
+      ],
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "visible": false,
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "strokes": [],
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "layoutMode": "VERTICAL",
+      "counterAxisSizingMode": "FIXED",
+      "layoutWrap": "NO_WRAP",
+      "absoluteBoundingBox": {
+        "x": -5927,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5927,
+        "y": 7658,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "layoutSizingHorizontal": "FIXED",
+      "layoutSizingVertical": "HUG",
+      "effects": [],
+      "transitionNodeID": "1:2082",
+      "transitionDuration": 300,
+      "transitionEasing": "EASE_OUT",
+      "interactions": [
+        {
+          "trigger": {
+            "type": "ON_HOVER"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "1:2082",
+              "navigation": "CHANGE_TO",
+              "transition": null,
+              "preserveScrollPosition": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "211:7098",
+      "name": "Group 100",
+      "type": "GROUP",
+      "scrollBehavior": "SCROLLS",
+      "children": [],
+      "blendMode": "PASS_THROUGH",
+      "clipsContent": false,
+      "background": [],
+      "fills": [],
+      "strokes": [],
+      "rectangleCornerRadii": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cornerSmoothing": 0,
+      "strokeWeight": 1,
+      "strokeAlign": "INSIDE",
+      "backgroundColor": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "absoluteBoundingBox": {
+        "x": -5609,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "absoluteRenderBounds": {
+        "x": -5609,
+        "y": 7532,
+        "width": 140,
+        "height": 45
+      },
+      "constraints": {
+        "vertical": "TOP",
+        "horizontal": "LEFT"
+      },
+      "effects": [],
+      "interactions": []
+    }
+  ],
+  "blendMode": "PASS_THROUGH",
+  "clipsContent": true,
+  "background": [
+    {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": {
+        "r": 0.9921568632125854,
+        "g": 0.9882352948188782,
+        "b": 0.9843137264251709,
+        "a": 1
+      }
+    }
+  ],
+  "fills": [
+    {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": {
+        "r": 0.9921568632125854,
+        "g": 0.9882352948188782,
+        "b": 0.9843137264251709,
+        "a": 1
+      }
+    }
+  ],
+  "strokes": [],
+  "cornerRadius": 5,
+  "cornerSmoothing": 0,
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "backgroundColor": {
+    "r": 0.9921568632125854,
+    "g": 0.9882352948188782,
+    "b": 0.9843137264251709,
+    "a": 1
+  },
+  "absoluteBoundingBox": {
+    "x": -6267,
+    "y": 7450,
+    "width": 993,
+    "height": 339
+  },
+  "absoluteRenderBounds": {
+    "x": -6267,
+    "y": 7450,
+    "width": 993,
+    "height": 339
+  },
+  "constraints": {
+    "vertical": "TOP",
+    "horizontal": "LEFT"
+  },
+  "effects": [],
+  "interactions": []
+}
