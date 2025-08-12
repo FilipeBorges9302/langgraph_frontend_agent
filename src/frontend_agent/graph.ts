@@ -65,7 +65,7 @@ const hasFigmaQueryType = async (state: typeof StateAnnotation.State) => {
     const endpoint = `https://api.figma.com/v1/files/${fileKey}/nodes?ids=${nodeId}&depth=1`;
 
     const headers = {
-        "X-Figma-Token": "figd_2PhTtvz20ny6WOq2RfNNUUxKKcDLQZOYJzUhrHY-",
+        "X-Figma-Token": process.env.FIGMA_API_KEY,
         "Accept": "application/json"
     };
 
